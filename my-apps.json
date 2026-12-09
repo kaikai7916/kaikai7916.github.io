@@ -1,0 +1,42 @@
+{
+  "_說明": "所有 APP 共用的『下載我的其他 APP 送獎勵』清單。網址 https://kaikai7916.github.io/my-apps.json。reward：default 是預設，也可以用『送獎勵的那個 APP 的套件名稱』各自指定；live=false 先不顯示（例如還在封閉測試）。",
+  "apps": [
+    {
+      "pkg": "com.kaikai.privatevault",
+      "name": {
+        "en": "Private Vault",
+        "zh": "隱私保險箱",
+        "ja": "Private Vault",
+        "ko": "프라이빗 금고",
+        "es": "Bóveda Privada",
+        "pt": "Cofre Privado",
+        "id": "Brankas Pribadi",
+        "vi": "Két Sắt Riêng Tư",
+        "hi": "प्राइवेट वॉल्ट",
+        "ar": "الخزنة الخاصة",
+        "th": "ตู้เซฟส่วนตัว",
+        "de": "Privater Tresor"
+      },
+      "reward": { "default": 50 },
+      "live": true
+    },
+    {
+      "pkg": "com.kaisever.wanneng",
+      "name": { "en": "Wanneng Ledger", "zh": "萬能記帳本" },
+      "reward": { "default": 50 },
+      "live": false
+    },
+    {
+      "pkg": "tw.seventhdoor.app",
+      "name": { "en": "The Seventh Door", "zh": "第七扇門" },
+      "reward": { "default": 50 },
+      "live": false
+    },
+    {
+      "pkg": "com.kaisever.playtestmutual",
+      "name": { "en": "Play App Closed Test Buddy", "zh": "Play App 封閉測試互助" },
+      "reward": { "default": 50 },
+      "live": false
+    }
+  ]
+}
