@@ -17,25 +17,67 @@
         "th": "ตู้เซฟส่วนตัว",
         "de": "Privater Tresor"
       },
-      "reward": { "default": 50 },
+      "reward": {
+        "default": 50
+      },
       "live": true
     },
     {
       "pkg": "com.kaisever.wanneng",
-      "name": { "en": "Wanneng Ledger", "zh": "萬能記帳本" },
-      "reward": { "default": 50 },
+      "name": {
+        "en": "Wanneng Ledger",
+        "zh": "萬能記帳本"
+      },
+      "reward": {
+        "default": 50
+      },
       "live": false
     },
     {
       "pkg": "tw.seventhdoor.app",
-      "name": { "en": "The Seventh Door", "zh": "第七扇門" },
-      "reward": { "default": 50 },
+      "name": {
+        "en": "The Seventh Door",
+        "zh": "第七扇門"
+      },
+      "reward": {
+        "default": 50
+      },
       "live": false
     },
     {
       "pkg": "com.kaisever.playtestmutual",
-      "name": { "en": "Play App Closed Test Buddy", "zh": "Play App 封閉測試互助" },
-      "reward": { "default": 50 },
+      "name": {
+        "en": "Play App Closed Test Buddy",
+        "zh": "Play App 封閉測試互助"
+      },
+      "reward": {
+        "default": 50
+      },
+      "live": false
+    },
+    {
+      "pkg": "com.crazykai.luxedream",
+      "name": {
+        "en": "Luxe Dream Factory",
+        "zh": "奢購夢工場",
+        "ja": "ラグジュ・ドリーム工房",
+        "ko": "럭스 드림 팩토리",
+        "es": "Fábrica de Sueños de Lujo",
+        "pt": "Fábrica de Sonhos de Luxo",
+        "de": "Luxus-Traumfabrik",
+        "it": "Fabbrica dei Sogni di Lusso",
+        "nl": "Luxe Droomfabriek",
+        "pl": "Fabryka Luksusowych Marzeń",
+        "cs": "Továrna na luxusní sny",
+        "id": "Pabrik Mimpi Mewah",
+        "vi": "Xưởng Mơ Xa Xỉ",
+        "th": "โรงงานความฝันหรูหรา",
+        "hi": "लक्ज़री ड्रीम फ़ैक्टरी",
+        "ar": "مصنع الأحلام الفاخرة"
+      },
+      "reward": {
+        "default": 50
+      },
       "live": false
     }
   ]
